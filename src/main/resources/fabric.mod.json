@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "tmbackpacks",
+	"version": "${version}",
+	"name": "TM Backpacks",
+	"description": "Backpacks portatiles en 2 tamanos, equipables con Trinkets.",
+	"authors": [
+		"halcon.dev"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.halcon.tmbackpacks.TmBackpacksMod"
+		],
+		"client": [
+			"dev.halcon.tmbackpacks.client.TmBackpacksModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": ">=26.1 <26.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"trinkets": ">=4.0.0-beta.3"
+	}
+}

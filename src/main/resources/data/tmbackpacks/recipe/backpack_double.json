@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"key": {
+		"L": "minecraft:leather",
+		"C": "minecraft:chest",
+		"B": "tmbackpacks:backpack"
+	},
+	"pattern": [
+		"LCL",
+		"LBL",
+		"LCL"
+	],
+	"result": {
+		"id": "tmbackpacks:backpack_double",
+		"count": 1
+	}
+}

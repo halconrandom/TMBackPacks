@@ -1,0 +1,7 @@
+{
+	"parent": "tmbackpacks:item/backpack_base",
+	"textures": {
+		"0": "tmbackpacks:item/backpacktextureone",
+		"particle": "tmbackpacks:item/backpacktextureone"
+	}
+}
